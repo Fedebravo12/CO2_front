@@ -285,7 +285,7 @@ a { color: inherit; text-decoration: none; }
 .nav-zona { position: relative; flex: 1; min-height: 0; display: flex; flex-direction: column; }
 /* Si el alto no alcanza, el menú se desplaza sin barras: el borde que sigue se desvanece
    y una flecha indica que hay más opciones hacia ese lado. */
-.nav { display: flex; flex-direction: column; gap: 4px; flex: 1; min-height: 0; overflow-x: hidden; overflow-y: auto; scrollbar-width: none; }
+.nav { display: flex; flex-direction: column; gap: 2px; flex: 1; min-height: 0; overflow-x: hidden; overflow-y: auto; scrollbar-width: none; }
 .nav::-webkit-scrollbar { display: none; }
 .nav.mas-abajo { mask-image: linear-gradient(to bottom, #000 calc(100% - 40px), transparent); }
 .nav.mas-arriba { mask-image: linear-gradient(to bottom, transparent, #000 40px); }
@@ -303,7 +303,8 @@ a { color: inherit; text-decoration: none; }
   display: flex;
   align-items: center;
   gap: 10px;
-  padding: 10px 12px;
+  padding: 0.65em 12px;
+  height: 2.4em;
   border-radius: 10px;
   color: var(--tone-b7c4d0);
   border: 0;

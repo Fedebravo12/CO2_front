@@ -88,8 +88,6 @@
 .tc-card .tc-progress { flex-shrink: 0; }
 @media (max-height: 720px) {
   .app-dashboard .sidebar { padding-bottom: 10px; }
-  .app-dashboard .nav { gap: 2px; }
-  .app-dashboard .nav-link { padding-block: 6px; }
   .app-dashboard .sidebar-foot { padding-top: 6px; }
 }
 @media (max-width: 600px) {
